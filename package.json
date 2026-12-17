@@ -24,7 +24,7 @@
     "@turf/distance": "7.3.5",
     "@turf/helpers": "7.3.5",
     "@turf/random": "7.3.5",
-    "firebase": "12.12.0",
+    "firebase": "13.5.1",
     "lit": "3.3.2",
     "ol": "10.9.0"
   },
